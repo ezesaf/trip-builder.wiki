@@ -1,6 +1,4 @@
-# Project Installation
- 
-Clone the project
+ Clone the project
 `git clone https://github.com/ezesaf/trip-builder.git`
 
 Install dependencies
